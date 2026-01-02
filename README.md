@@ -1,16 +1,39 @@
-# React + Vite
+🎨 Paint App - React Canvas Drawing Tool
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive Paint App built with React.js allowing users to draw with custom colors, brush sizes, and opacity. Perfect for showcasing front-end skills in React, state management, and HTML Canvas manipulation.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Draw freely on the canvas using the mouse.
 
-## React Compiler
+Customizable brush color with a color picker.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Adjust brush width using a sleek range slider.
 
-## Expanding the ESLint configuration
+Control brush opacity for subtle or bold strokes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive and fully styled UI for an attractive user experience.
+
+Real-time drawing without page reloads.
+
+Cross-browser support (Chrome, Firefox, Edge).
+
+🛠️ Tech Stack
+
+Frontend: React.js, HTML5 Canvas, CSS3
+
+State Management: React useState & useRef
+
+Styling: Inline styles + CSS file for custom sliders
+
+No backend required – purely client-side
+
+⚡ Features in Action
+
+Change brush color dynamically.
+
+Increase/decrease brush size for detailed or broad strokes.
+
+Adjust opacity for transparency effects.
+
+Canvas clears on reload, ensuring a fresh drawing every time.
