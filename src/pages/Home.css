@@ -1,0 +1,32 @@
+input[type="range"]::-webkit-slider-thumb {
+  background: #360fe2; /* works, remove 'ff' */
+}
+input[type="range"]::-moz-range-thumb {
+  background: #360fe2;
+}
+
+.custom-range {
+  -webkit-appearance: #360fe2;
+  width: 160px;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  outline: none;
+}
+
+.custom-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #360fe2;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.custom-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #360fe2;
+  border-radius: 50%;
+  cursor: pointer;
+}
